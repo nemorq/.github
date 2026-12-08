@@ -1,0 +1,3 @@
+# Nemorq
+
+Nobody is indispensable.
